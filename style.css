@@ -1,0 +1,19 @@
+body {
+    background-color: #2b2b2b; /* Темный фон, как в блиндаже */
+    color: #ffffff; /* Белый текст */
+    font-family: Arial, sans-serif; /* Шрифт */
+    text-align: center; /* Текст по центру */
+}
+
+h1 {
+    color: #ffd700; /* Золотой заголовок */
+    text-transform: uppercase; /* Делаем ЗАГЛАВНЫМИ */
+}
+
+/* Вот здесь мы настраиваем твою картинку fon.jpeg */
+img {
+    width: 500px; /* Ширина картинки. Можешь поменять на 300 или 600 */
+    border: 3px solid #ffd700; /* Золотая рамка вокруг картинки */
+    border-radius: 10px; /* Закругляем углы */
+    margin-top: 20px; /* Отступ сверху */
+} a { color: #ffd700; font-size: 20px; }
